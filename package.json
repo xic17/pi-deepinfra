@@ -1,5 +1,5 @@
 {
-  "name": "pi-deepinfra",
+  "name": "@xic17/pi-deepinfra",
   "version": "1.0.0",
   "description": "DeepInfra provider for the pi coding agent: dynamic model discovery from the DeepInfra catalog plus a /login API key flow",
   "keywords": ["pi-package"],

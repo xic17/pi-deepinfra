@@ -34,7 +34,7 @@ Proveedor de [DeepInfra](https://deepinfra.com) para el agente de código
 pi install git:github.com/xic17/pi-deepinfra@v1.0.0
 
 # O desde npm (si está publicado)
-pi install npm:pi-deepinfra
+pi install npm:@xic17/pi-deepinfra
 
 # Probar sin instalar
 pi -e ./pi-deepinfra --list-models "deepinfra/"
