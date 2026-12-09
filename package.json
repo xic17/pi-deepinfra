@@ -1,0 +1,19 @@
+{
+  "name": "pi-deepinfra",
+  "version": "1.0.0",
+  "description": "DeepInfra provider for the pi coding agent: dynamic model discovery from the DeepInfra catalog plus a /login API key flow",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xic17/pi-deepinfra.git"
+  },
+  "pi": {
+    "extensions": ["./extensions/deepinfra.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  }
+}
